@@ -783,22 +783,32 @@ The following articles represent the **scholarly expansion** of the above works.
 
 ### 1. The Heer–Ranjha Research Series
 Focus: Cultural hermeneutics and metrical analysis of the immortal folk legend.
+
 •	**Segment I (Ragnis 1–7)**: Published in The Academic | [DOI: 10.5281/zenodo.19542794]
+
 •	**Segment II (Ragnis 8–16)**: Published in SPIJSH | [DOI: 10.70558/SPIJSH.2026.v3.i4.45689]
+
 •	**Segment III (Ragnis 23–28)**: Published in RRIJM | [DOI: 10.31305/rrijm.2026.v11.n04.002]
 
 ### 2. The Adhirājan Research Series
 Focus: Documentation of Saang-Shaili Raginis and gendered consciousness.
+
 •	**Part I (Ragini 1–8)**: Published in IJCRT | [DOI: 10.5281/zenodo.20079163]
+
 •	**Part II (Ragini 9–16)**: Published in JETIR | [DOI: 10.5281/zenodo.20081437]
 
 ### 3. The Kissa Bhagat Puranmal Series
 Focus: Morality, Bhakti (devotion), and spiritual sainthood in folk narratives.
+
 •	**Volume I (Ragni 1–8)**: Published in IJHR | [DOI: 10.5281/zenodo.20084154]
+
 •	**Volume II (Ragni 9–18)**: Published in IJRAR | [DOI: 10.5281/zenodo.20086241]
 
 ### 🎯 Specialized Research Domains
 Anand Kumar Ashodhiya’s work is uniquely positioned at the intersection of:
+
 1.	**Pingal Shastra (Classical Prosody)**: Applying technical metrical rules (_Chhand, Matra, Yati_) to oral traditions.
+
 2.	**Linguistic Codification**: Transitioning Haryanvi from a spoken dialect (_Boli_) to a formalized literary language (_Bhasha_).
+
 3.	**Saang Tradition Aesthetics**: Analyzing the narrative and performative structures of North Indian folk theatre.
