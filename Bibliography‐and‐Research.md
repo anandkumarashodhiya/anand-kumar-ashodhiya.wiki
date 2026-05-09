@@ -812,3 +812,10 @@ Anand Kumar Ashodhiya’s work is uniquely positioned at the intersection of:
 2.	**Linguistic Codification**: Transitioning Haryanvi from a spoken dialect (_Boli_) to a formalized literary language (_Bhasha_).
 
 3.	**Saang Tradition Aesthetics**: Analyzing the narrative and performative structures of North Indian folk theatre.
+
+### 📖 Research Documentation & Methodology
+Access the official technical documentation and scholarly archives for this repository:
+
+*   🏠 **[Research Wiki Home](https://github.com/anandkumarashodhiya/anand-kumar-ashodhiya/wiki)** – Overview of the Haryanvi Ragni research project.
+*   🔬 **[Pingala Shastra Methodology](https://github.com/anandkumarashodhiya/anand-kumar-ashodhiya/wiki/Pingala-Shastra-Methodology-in-Haryanvi-Ragni)** – Technical framework for prosodic analysis.
+*   📚 **[Bibliography & Research Index](https://github.com/anandkumarashodhiya/anand-kumar-ashodhiya/wiki/Bibliography%E2%80%90and%E2%80%90Research)** – Authoritative list of published books and DOI-indexed articles.
