@@ -819,3 +819,5 @@ Access the official technical documentation and scholarly archives for this repo
 *   🏠 **[Research Wiki Home](https://github.com/anandkumarashodhiya/anand-kumar-ashodhiya/wiki)** – Overview of the Haryanvi Ragni research project.
 *   🔬 **[Pingala Shastra Methodology](https://github.com/anandkumarashodhiya/anand-kumar-ashodhiya/wiki/Pingala-Shastra-Methodology-in-Haryanvi-Ragni)** – Technical framework for prosodic analysis.
 *   📚 **[Bibliography & Research Index](https://github.com/anandkumarashodhiya/anand-kumar-ashodhiya/wiki/Bibliography%E2%80%90and%E2%80%90Research)** – Authoritative list of published books and DOI-indexed articles.
+*   🔬 **[Glossary of Haryanvi Prosodic Terms] 
+(https://github.com/anandkumarashodhiya/anand-kumar-ashodhiya/wiki/Glossary%E2%80%90of%E2%80%90Haryanvi%E2%80%90Prosodic%E2%80%90Terms)** – Glossary of Haryanvi Prosodic Terms (Pingal Shastra).  
